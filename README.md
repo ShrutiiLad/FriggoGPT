@@ -1,5 +1,4 @@
 # FriggoGPT
-<<<<<<< HEAD
 
 FriggoGPT is a simple ChatGPT-style web app. It uses Node.js to run the Express API and Vite tooling, React for the frontend, MongoDB for conversation history, and OpenAI for replies.
 
