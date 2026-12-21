@@ -16,8 +16,6 @@ FriggoGPT is a simple ChatGPT-style web app. It uses Node.js to run the Express 
 ### Chat Response
 ![Chat Response](screenshots/chat-response.png)
 
-### Sidebar
-![Sidebar](assets/sidebar.png)
 ## Features
 
 - Start conversations and switch between saved chats
