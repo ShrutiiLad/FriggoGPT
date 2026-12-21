@@ -1,4 +1,5 @@
 # FriggoGPT
+<<<<<<< HEAD
 
 FriggoGPT is a simple ChatGPT-style web app. It uses Node.js to run the Express API and Vite tooling, React for the frontend, MongoDB for conversation history, and OpenAI for replies.
 
@@ -108,3 +109,6 @@ npm run lint
 ## Security note
 
 This project currently has no login or per-user access control. The chat API is unauthenticated and the backend uses permissive CORS for local development. Do not expose it publicly or store sensitive conversations without adding authentication and restricting access first.
+=======
+FrigoGPT – An AI-powered conversational chatbot that delivers intelligent, context-aware responses through a clean and interactive user interface.
+>>>>>>> 673b19dbf0766e6e4abeadb41b5116e2f5786724
