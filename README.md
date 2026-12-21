@@ -7,14 +7,16 @@ FriggoGPT is a simple ChatGPT-style web app. It uses Node.js to run the Express 
 ### Chat Interface
 ![Chat Interface](screenshots/chat-interface.png)
 
+## Chat Response
+![Chat Response](screenshots/chat-response.png)
+
 ### DATABASE Representation
 ![Database Representation](screenshots/databaseRepresentation.png)
 
 ### POSTMAN TESTING
 ![POSTMAN TESTING](screenshots/POSTMAN-TESTING.png)
 
-### Chat Response
-![Chat Response](screenshots/chat-response.png)
+#
 
 ## Features
 
